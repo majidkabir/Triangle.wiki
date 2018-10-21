@@ -11,5 +11,5 @@ Equilateral extends Isosceles extends Scalene implements Triangle
 By inheritance every equilateral triangle also is an isosceles and scalene, and every isosceles triangle is a scalene.
 
 # My Assumptions
-In this implementation, I assumed that the sides is static and a triangle have a single type that is the most specific type, and I use the **Factory Design Pattern** which a triangle only should be created with the factory, and the factory determined the type and create the related triangle.
+In this implementation, I assumed that the triangle is immutable and a triangle have a single type that is the most specific type, and I use the **Factory Design Pattern** which a triangle only should be created with the factory, and the factory determined the type and create the related triangle.
 For **TriangleFactory** I use the static method for creating triangles, the other choice is using **Singletone Pattern** for factory class. 
